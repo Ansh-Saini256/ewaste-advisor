@@ -9,14 +9,23 @@ No account, no server, nothing stored: all logic runs in the browser.
 Open `index.html` in any browser. No install needed.
 
 ## Test
-`node tests/test_rules.js` (Node 18+). Latest output is saved in `tests/test_output.txt`.
+`node tests/test_rules.js` (Node 18+). 35 tests, including full rule coverage, safety and Hindi-completeness checks. Latest output is in `tests/test_output.txt`.
 
 ## Structure
 - `js/rules.js` - device catalogue + rule table (R01-R12) + matching engine. Advice lives in data, not code.
-- `js/app.js` - form handling and result display.
+- `js/i18n.js` - Hindi text (English / हिन्दी toggle on the page).
+- `js/app.js` - form handling, language toggle and result display.
 - `css/style.css` - responsive, light/dark theme.
-- `tests/` - 19 test cases including a full rule-coverage check.
-- `docs/` - screenshots from the running prototype.
+- `tests/` - unit tests.
+- `docs/` - screenshots, diagrams, `sources.md`, `rules-review.md`, `lifespan-assumptions.md`, `contribution-log.md`, `interview-questions.md`.
+
+## Add a new rule or device
+1. Edit `RULES` or `DEVICES` in `js/rules.js`.
+2. Add the Hindi text in `js/i18n.js` (same rule id / device key).
+3. Run `node tests/test_rules.js`. The coverage and Hindi tests show what is missing.
+
+## Video
+Progress video link:https://youtu.be/G8oUkeEVszA
 
 ## Team
 Ansh Saini (S26CSEU3522), Aryan Bhati (S26CSEU3529), Shashank Sharma (S26CSEU3520), Gurpreet Singh (S26CSEU3495)

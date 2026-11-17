@@ -8,53 +8,59 @@
 </head>
 <body>
 <main>
+  <div class="langbar" role="group" aria-label="Language / भाषा">
+    <button type="button" id="lang-en" class="lang" aria-pressed="true">English</button>
+    <button type="button" id="lang-hi" class="lang" aria-pressed="false" lang="hi">हिन्दी</button>
+  </div>
   <header>
-    <h1>E-Waste Advisor</h1>
-    <p class="sub">Not sure what to do with an old device? Answer three questions and get a clear suggestion: repair, resell, donate or recycle.</p>
+    <h1 data-i18n="title">E-Waste Advisor</h1>
+    <p class="sub" data-i18n="sub">Not sure what to do with an old device? Answer three questions and get a clear suggestion: repair, resell, donate or recycle.</p>
   </header>
 
   <section class="card" aria-labelledby="q-title">
-    <h2 id="q-title">About your device</h2>
+    <h2 id="q-title" data-i18n="aboutDevice">About your device</h2>
     <div class="field">
-      <label for="device">1. What is it?</label>
-      <select id="device"><option value="">Choose a device</option></select>
+      <label for="device" data-i18n="q1">1. What is it?</label>
+      <select id="device"><option value="" data-i18n="chooseDevice">Choose a device</option></select>
     </div>
     <div class="field">
-      <label for="age">2. How old is it (in years)?</label>
+      <label for="age" data-i18n="q2">2. How old is it (in years)?</label>
       <input id="age" type="number" min="0" max="30" step="0.5" inputmode="decimal" placeholder="e.g. 3">
     </div>
     <div class="field">
-      <label for="condition">3. What condition is it in?</label>
-      <select id="condition"><option value="">Choose a condition</option></select>
+      <label for="condition" data-i18n="q3">3. What condition is it in?</label>
+      <select id="condition"><option value="" data-i18n="chooseCond">Choose a condition</option></select>
     </div>
     <div class="field">
-      <label for="warranty">Is it still under warranty? <span class="opt">(optional)</span></label>
+      <label for="warranty"><span data-i18n="warranty">Is it still under warranty?</span> <span class="opt" data-i18n="optional">(optional)</span></label>
       <select id="warranty">
-        <option value="no">No / not sure</option>
-        <option value="yes">Yes</option>
+        <option value="no" data-i18n="warrNo">No / not sure</option>
+        <option value="yes" data-i18n="warrYes">Yes</option>
       </select>
     </div>
     <div id="errors" class="errors" role="alert" hidden></div>
-    <button id="go" type="button">Get advice</button>
+    <button id="go" type="button" data-i18n="go">Get advice</button>
   </section>
 
-  <section id="result" class="card result" aria-live="polite" hidden>
-    <p class="kicker">Our suggestion</p>
+  <section id="result" class="card result" aria-live="polite" tabindex="-1" hidden>
+    <p class="kicker" data-i18n="kicker">Our suggestion</p>
     <h2 id="r-action"></h2>
     <p id="r-why" class="why"></p>
     <div id="r-warn" class="warn" hidden></div>
     <p id="r-alts" class="alts"></p>
-    <h3>What to do next</h3>
+    <h3 data-i18n="next">What to do next</h3>
     <ol id="r-steps"></ol>
-    <p class="basis">Rule <span id="r-rule"></span> &middot; Based on: <span id="r-basis"></span></p>
+    <p class="basis"><span data-i18n="rule">Rule</span> <span id="r-rule"></span> &middot; <span data-i18n="basedOn">Based on</span>: <span id="r-basis"></span></p>
+    <button id="again" type="button" class="secondary" data-i18n="again">Start again</button>
   </section>
 
   <footer>
-    <p>Privacy: nothing you enter leaves your browser. No account, no tracking, nothing is stored.</p>
-    <p>This is general guidance, not legal advice. Check local rules and use authorised recyclers.</p>
+    <p data-i18n="privacy">Privacy: nothing you enter leaves your browser. No account, no tracking, nothing is stored.</p>
+    <p data-i18n="disclaimer">This is general guidance, not legal advice. Check local rules and use authorised recyclers.</p>
   </footer>
 </main>
 <script src="js/rules.js"></script>
+<script src="js/i18n.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

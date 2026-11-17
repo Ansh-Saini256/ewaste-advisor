@@ -26,7 +26,10 @@
     printer:    { label: "Printer",                     usefulLife: 6, repairable: false, hasData: false },
     appliance:  { label: "Small appliance",             usefulLife: 6, repairable: true,  hasData: false },
     accessory:  { label: "Charger / cable / earphones", usefulLife: 3, repairable: false, hasData: false },
-    powerbank:  { label: "Power bank / battery pack",   usefulLife: 3, repairable: false, hasData: false }
+    powerbank:  { label: "Power bank / battery pack",   usefulLife: 3, repairable: false, hasData: false },
+    camera:     { label: "Camera",                      usefulLife: 6, repairable: true,  hasData: true  },
+    smartwatch: { label: "Smartwatch / fitness band",   usefulLife: 3, repairable: false, hasData: true  },
+    router:     { label: "Wi-Fi router / modem",        usefulLife: 5, repairable: false, hasData: true  }
   };
 
   const CONDITIONS = {
@@ -59,12 +62,12 @@
     { id: "R01", priority: 1, device: "any", age: "any", cond: ["hazard"], warranty: "any",
       action: "recycle", alts: [],
       why: "A damaged or swollen battery can overheat or catch fire. It is not safe to repair, sell or give away. Only an authorised e-waste recycler should handle it.",
-      basis: "Safe handling of hazardous components (E-Waste Rules 2022: authorised collection / recycler)" },
+      basis: "Safe handling of hazardous components; hand over only to registered recyclers (E-Waste Rules 2022)" },
 
     { id: "R02", priority: 2, device: "any", age: "any", cond: ["minor", "major"], warranty: "yes",
       action: "repair", alts: ["recycle"],
       why: "It is still under warranty, so the maker may fix it for free or at low cost. That keeps the device in use and costs you nothing.",
-      basis: "Repair-first (waste hierarchy); producer responsibility (EPR)" },
+      basis: "Repair first (waste hierarchy); producers' take-back duty (EPR)" },
 
     { id: "R03", priority: 3, device: "repairable", age: ["young"], cond: ["good"], warranty: "any",
       action: "resell", alts: ["donate"],
@@ -104,12 +107,12 @@
     { id: "R10", priority: 10, device: "any", age: ["old"], cond: ["major"], warranty: "any",
       action: "recycle", alts: [],
       why: "It is old and not working. Repair is rarely worth it, and its metals and plastics are better recovered by a proper recycler than lost in a landfill.",
-      basis: "Environmentally sound recycling (E-Waste Rules 2022)" },
+      basis: "Environmentally sound recycling through registered recyclers (E-Waste Rules 2022)" },
 
     { id: "R11", priority: 11, device: "notRepairable", age: "any", cond: ["minor", "major"], warranty: "any",
       action: "recycle", alts: [],
       why: "This kind of item is rarely worth repairing. Please do not put it in the household bin: it holds metals and plastics that a recycler can recover.",
-      basis: "Environmentally sound recycling (E-Waste Rules 2022)" },
+      basis: "Environmentally sound recycling through registered recyclers (E-Waste Rules 2022)" },
 
     { id: "R12", priority: 12, device: "notRepairable", age: "any", cond: ["good"], warranty: "any",
       action: "donate", alts: ["recycle"],
