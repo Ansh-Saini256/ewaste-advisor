@@ -1,0 +1,8 @@
+Scenarios: 144
+repair    28 19.4%
+resell    14 9.7%
+donate    22 15.3%
+recycle   80 55.6%
+Repair/resell/donate before recycling: 64 44.4%
+By condition: {"good":{"repair":0,"resell":14,"donate":22,"recycle":0},"minor":{"repair":14,"resell":0,"donate":0,"recycle":22},"major":{"repair":14,"resell":0,"donate":0,"recycle":22},"hazard":{"repair":0,"resell":0,"donate":0,"recycle":36}}
+Working or minor-fault scenarios routed to reuse/repair: 50/72

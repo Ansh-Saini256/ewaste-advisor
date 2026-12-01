@@ -25,9 +25,9 @@ Open `index.html` in any browser. No install needed.
 3. Run `node tests/test_rules.js`. The coverage and Hindi tests show what is missing.
 
 ## Video
-Progress video link:https://youtu.be/G8oUkeEVszA
+Progress video link: (add after upload)
 
-## Team
+## Team (GreenLoop)
 Ansh Saini (S26CSEU3522), Aryan Bhati (S26CSEU3529), Shashank Sharma (S26CSEU3520), Gurpreet Singh (S26CSEU3495)
 
 ## Sources
