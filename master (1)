@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 f9a73082a6b2ce90b0974f64da0bd9cfacbfd523 Team <team@example.com> 1793555194 +0000	commit (initial): Add rules engine (device catalogue, rule table R01-R12) and unit tests
+f9a73082a6b2ce90b0974f64da0bd9cfacbfd523 bdc4a4c47edb007186d26a62d05a1c5090ceb312 Team <team@example.com> 1793555194 +0000	commit: Add web interface: input form and result card
+bdc4a4c47edb007186d26a62d05a1c5090ceb312 73ec8619281aa942e145eb614607e226019b8ac0 Team <team@example.com> 1793555194 +0000	commit: Add README and prototype screenshots
+73ec8619281aa942e145eb614607e226019b8ac0 0c538ad42be3c7410108cc034f0f91dbc1337edf Team <team@example.com> 1793555279 +0000	commit: Add architecture and workflow diagrams
+0c538ad42be3c7410108cc034f0f91dbc1337edf 86e6d98b53d7f9b9358a1984eacb04b8d9cd1607 Team <team@example.com> 1793557934 +0000	commit: Add Hindi, Start again, new devices, more tests and research/review docs
+86e6d98b53d7f9b9358a1984eacb04b8d9cd1607 db3f500ce1fb282ae35fa50d647dbed0d0b865a7 Team <team@example.com> 1794898805 +0000	commit: Add data-flow diagram
